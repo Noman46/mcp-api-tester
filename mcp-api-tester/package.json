@@ -1,0 +1,20 @@
+{
+  "name": "mcp-api-tester",
+  "version": "1.0.0",
+  "description": "Local MCP server that tests the Own Dog API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "suite": "node scripts/run-suite.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "axios": "^1.13.4",
+    "dotenv": "^17.2.3",
+    "zod": "^4.3.6"
+  }
+}
